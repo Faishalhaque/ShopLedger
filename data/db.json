@@ -1,0 +1,212 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Rice",
+      "hsn": "1006",
+      "price": 640,
+      "sku": "DEMO-01",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "name": "Sunflower oil",
+      "hsn": "1512",
+      "price": 190,
+      "sku": "DEMO-02",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 3,
+      "name": "Butter",
+      "hsn": "0405",
+      "price": 260,
+      "sku": "DEMO-03",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 4,
+      "name": "Tea",
+      "hsn": "0902",
+      "price": 140,
+      "sku": "DEMO-04",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 5,
+      "name": "Groundnut oil",
+      "hsn": "1508",
+      "price": 1120,
+      "sku": "DEMO-05",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 6,
+      "name": "Syrup",
+      "hsn": "2106",
+      "price": 180,
+      "sku": "DEMO-06",
+      "category": "General",
+      "unit": "pack",
+      "stock": 40,
+      "reserved": 0,
+      "reorderLevel": 5
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo account",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "date": "01/04/2025",
+      "customer": "Demo shopper",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "qty": 1,
+          "sku": "DEMO-01",
+          "name": "Rice",
+          "hsn": "1006",
+          "price": 640
+        },
+        {
+          "id": 3,
+          "qty": 1,
+          "sku": "DEMO-03",
+          "name": "Butter",
+          "hsn": "0405",
+          "price": 260
+        }
+      ],
+      "coupon": "",
+      "subtotal": 900,
+      "discount": 0,
+      "tax": 63.2,
+      "total": 963.2
+    },
+    {
+      "id": 1002,
+      "date": "01/04/2025",
+      "customer": "Demo shopper",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "qty": 1,
+          "sku": "DEMO-01",
+          "name": "Rice",
+          "hsn": "1006",
+          "price": 640
+        },
+        {
+          "id": 2,
+          "qty": 2,
+          "sku": "DEMO-02",
+          "name": "Sunflower oil",
+          "hsn": "1512",
+          "price": 190
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 1020,
+      "discount": 102,
+      "tax": 45.9,
+      "total": 963.9
+    },
+    {
+      "id": 1003,
+      "date": "01/04/2025",
+      "customer": "Demo shopper",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 3,
+          "qty": 1,
+          "sku": "DEMO-03",
+          "name": "Butter",
+          "hsn": "0405",
+          "price": 260
+        },
+        {
+          "id": 4,
+          "qty": 1,
+          "sku": "DEMO-04",
+          "name": "Tea",
+          "hsn": "0902",
+          "price": 140
+        }
+      ],
+      "coupon": "FLAT50",
+      "subtotal": 400,
+      "discount": 50,
+      "tax": 49.35,
+      "total": 399.35
+    },
+    {
+      "id": 1004,
+      "date": "01/04/2025",
+      "customer": "Demo shopper",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 5,
+          "qty": 2,
+          "sku": "DEMO-05",
+          "name": "Groundnut oil",
+          "hsn": "1508",
+          "price": 1120
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 2240,
+      "discount": 150,
+      "tax": 104.5,
+      "total": 2194.5
+    }
+  ],
+  "settlements": [],
+  "auditLog": [],
+  "nextOrderId": 1005,
+  "nextSettlementId": 501
+}
